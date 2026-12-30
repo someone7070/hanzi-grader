@@ -1,0 +1,2 @@
+# Hanzi Memes v001
+Browser PWA and Node.js CLI share core-v001.mjs. Run `node cli.mjs` for command discovery or `node cli.mjs '{"command":"state"}'`. Set HANZI_STATE to choose a local state file. Browser and CLI storage are separate; export/import transfers data. Demo only; private deck is not bundled. No runtime AI dependency. Character drawing and animation deferred.
